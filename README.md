@@ -11,6 +11,7 @@ Actualmente me encuentro en una fase de preparación.
 - [ ] Configuración de redes internas y cortafuegos.
 
 Roadmap de Aprendizaje
+
 A medida que avance, iré subiendo la documentación de cada etapa a este repositorio:
 1. Fundamentos: BIOS/UEFI, particiones Linux y direccionamiento IP.
 2. Virtualización: Creación y gestión de VMs, clones y snapshots.
